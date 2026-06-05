@@ -1,0 +1,14 @@
+{
+  "name": "node-http-crud-nativo",
+  "version": "1.0.0",
+  "description": "Base de CRUD com Node.js nativo, sem Express.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check src/app.js && node --check src/controllers/userController.js && node --check src/database/memoryDatabase.js && node --check src/models/userModel.js && node --check src/repositories/userRepository.js && node --check src/routes/userRoutes.js && node --check src/services/userService.js && node --check src/utils/http.js",
+    "test": "node scripts/smokeTest.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
